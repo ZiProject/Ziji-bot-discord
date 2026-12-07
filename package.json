@@ -45,7 +45,7 @@
 		"axios": "^1.13.5",
 		"axios-cookiejar-support": "^7.0.0",
 		"chalk": "^4.1.2",
-		"cloudflared": "^0.7.1",
+		"cloudflared": "^0.9.0",
 		"cross-env": "^10.1.0",
 		"discord-gamecord": "^4.4.2",
 		"discord-giveaways": "^6.0.1",
